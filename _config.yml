@@ -1,0 +1,6 @@
+title: "Whisper Transcription: Local and Cloud Speech-to-Text Compared, with Runnable Scripts"
+description: "Whisper transcription guide: local vs cloud speech-to-text compared (faster-whisper, whisper.cpp, MLX, Parakeet, OpenAI, Deepgram and more), with runnable transcription scripts, SRT/VTT subtitles, WER calculator and accuracy tips."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

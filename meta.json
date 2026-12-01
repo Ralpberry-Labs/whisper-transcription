@@ -1,0 +1,5 @@
+{
+  "description": "Whisper transcription guide: local vs cloud speech-to-text compared (faster-whisper, whisper.cpp, MLX, Parakeet, OpenAI, Deepgram and more), with runnable transcription scripts, SRT/VTT subtitles, WER calculator and accuracy tips.",
+  "topics": ["whisper", "whisper-transcription", "speech-to-text", "speech-recognition", "asr", "transcription", "faster-whisper", "whisper-cpp", "subtitles", "word-error-rate", "audio-transcription", "python", "openai-whisper"],
+  "pages": true
+}
